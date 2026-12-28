@@ -4,6 +4,11 @@ A responsive web app that gives you a random meal idea with everything you need 
 
 **Live Demo:** https://mariamashraf-fs.github.io/whats-for-dinner/
 
+## Demo
+Watch a full walkthrough of the recipe view, tabs, and mobile layout:
+
+https://github.com/user-attachments/assets/63b617e7-0e2f-47fa-84d4-f33381adf5b8
+
 ## Features
 - Random recipe suggestion with the **Try Another Recipe** button
 - Tabs for **Ingredients**, **Instructions**, **Nutrition**, and **Chef's Tips**
